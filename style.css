@@ -12,6 +12,11 @@ body{
     color: var(--text);
     text-align:center;
     margin: 200px;
-    cursor:
+    cursor: url(https://img.icons8.com/?size=100&id=39422&format=png&color=000000) 16 16, auto;
 
+}
+
+img{
+    border-radius: 15px;
+    box-shadow: 0 6px 6px rgb(255, 255, 255);
 }
